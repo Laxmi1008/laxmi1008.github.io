@@ -261,7 +261,7 @@ if (article) {
       .then(text => {
         const p = parsePost(slug, text);
         if (p.draft && !IS_PREVIEW) return notFound();
-        document.title = `${p.title} | Shewalem Hailemicheal`;
+        document.title = `${p.title} | Shewalem Hailemichael`;
         if (p.summary) document.querySelector('meta[name="description"]')?.setAttribute('content', p.summary);
         article.innerHTML = `
           <header>
