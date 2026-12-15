@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Shewalem Hailemicheal</title>
+  <meta name="description" content="Get in touch with Shewalem Hailemicheal about cybersecurity roles and projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="wrap">
+    <header class="topbar label">
+      <a class="brand" href="index.html">Shewalem Hailemicheal</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="blog.html">Blog</a><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </header>
+
+    <div class="masthead page">
+      <h1>Let's talk<span>.</span></h1>
+    </div>
+    <div class="dateline label">
+      <span>Contact</span>
+      <span>I usually reply within 1–2 days</span>
+    </div>
+
+    <main id="main">
+      <section class="contact-grid">
+        <div>
+          <p class="lead dropcap">Hiring for a SOC, cybersecurity or ISSO role? Have a question about one of my projects? Or just want to swap notes on a lab? Send me a message. I read every one.</p>
+          <div class="contact-facts">
+            <div><span class="label red">Email</span><br><a href="mailto:Laxami108kali@outlook.com">Laxami108kali@outlook.com</a></div>
+            <div><span class="label red">Open to</span><br><span style="font-family:var(--display);font-size:1.3rem;font-weight:700">SOC Analyst · Cybersecurity Specialist · ISSO</span></div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="form" novalidate>
+          <span class="label">Write to me</span>
+          <div class="row">
+            <div class="field">
+              <label class="label" for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+              <div class="error-msg">Please tell me your name.</div>
+            </div>
+            <div class="field">
+              <label class="label" for="email">Your email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <div class="error-msg">Please enter a valid email.</div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="topic">What's it about?</label>
+            <select id="topic" name="topic">
+              <option>Job opportunity</option>
+              <option>Question about a project</option>
+              <option>Blog post feedback</option>
+              <option>Just saying hello</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="label" for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+            <div class="error-msg">Please write a short message.</div>
+          </div>
+          <div>
+            <button class="btn solid" type="submit">Send message &rarr;</button>
+          </div>
+          <p class="form-note">Pressing Send opens your email app with your message ready to go.</p>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer" style="padding-top:2rem">
+    <div class="wrap">
+      <div class="row label" style="margin-top:0;border-top:none;padding-top:0">
+        <span>&copy; <span data-year></span> Shewalem Hailemicheal</span>
+        <nav aria-label="Footer"><a href="about.html">About</a><a href="projects.html">Projects</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
