@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Shewalem Hailemicheal</title>
+  <meta name="description" content="Hands-on cybersecurity projects and labs by Shewalem Hailemicheal: packet analysis, SQL auditing, Linux log investigation and NIST RMF.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="wrap">
+    <header class="topbar label">
+      <a class="brand" href="index.html">Shewalem Hailemicheal</a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <div class="masthead page">
+      <h1>The Work<span>.</span></h1>
+    </div>
+    <div class="dateline label">
+      <span>Projects &amp; hands-on labs</span>
+      <span>4 features</span>
+    </div>
+
+    <main id="main">
+      <section class="sec" style="padding-bottom:3rem">
+        <p class="deck dropcap" style="max-width:52ch;margin:0">Hands-on labs where I practiced the real work of a SOC analyst and an ISSO: finding the problem, proving it, and writing up what to do next.</p>
+      </section>
+
+      <article class="feature" id="linux-logs">
+        <div>
+          <div class="num">01</div>
+          <div class="tools" style="margin-top:1rem">Bash · grep · sed · awk</div>
+        </div>
+        <div>
+          <span class="label red">Linux</span>
+          <h2>Linux Authentication Log Parser &amp; Incident Investigation</h2>
+          <p class="lead" style="max-width:none">I worked in the Linux terminal to investigate system, security and authorization logs, especially <code>/var/log/auth.log</code>.</p>
+          <ul>
+            <li>Filtered log records to isolate brute-force SSH login attempts.</li>
+            <li>Pinpointed the source IP addresses behind the attacks.</li>
+            <li>Drafted clear remediation steps for the team.</li>
+          </ul>
+          <div class="learned">What I learned: logs aren't noise. They're just unsorted, and a few small commands can sort them.</div>
+        </div>
+      </article>
+
+      <article class="feature" id="packet-analysis">
+        <div>
+          <div class="num">02</div>
+          <div class="tools" style="margin-top:1rem">Wireshark · tcpdump · PCAP</div>
+        </div>
+        <div>
+          <span class="label red">Network</span>
+          <h2>Network Packet Analysis &amp; Incident Triage</h2>
+          <p class="lead" style="max-width:none">I captured and analyzed packet captures (PCAP files) to investigate simulated network intrusions and unusual traffic.</p>
+          <ul>
+            <li>Used tcpdump to capture traffic and Wireshark to dig into each conversation.</li>
+            <li>Found credentials sent without encryption, unauthorized port scans and possible malicious payloads.</li>
+            <li>Turned the findings into structured incident analysis reports.</li>
+          </ul>
+          <div class="learned">What I learned: a few good display filters cut thousands of packets down to the handful that matter.</div>
+        </div>
+      </article>
+
+      <article class="feature" id="sql-audit">
+        <div>
+          <div class="num">03</div>
+          <div class="tools" style="margin-top:1rem">SQL · MariaDB · MySQL</div>
+        </div>
+        <div>
+          <span class="label red">Data</span>
+          <h2>SQL Security Auditing &amp; Access Control</h2>
+          <p class="lead" style="max-width:none">I audited database access tables to see who could do what, and whether they should.</p>
+          <ul>
+            <li>Wrote SQL queries to filter user permissions and spot privilege escalation risks.</li>
+            <li>Applied filters and constraints to enforce the principle of least privilege.</li>
+          </ul>
+          <div class="learned">What I learned: most access problems aren't hacks. They're permissions nobody remembered to remove.</div>
+        </div>
+      </article>
+
+      <article class="feature" id="nist-rmf">
+        <div>
+          <div class="num">04</div>
+          <div class="tools" style="margin-top:1rem">NIST SP 800-37 · SP 800-53</div>
+        </div>
+        <div>
+          <span class="label red">GRC</span>
+          <h2>NIST RMF &amp; System Security Plan (SSP) Alignment</h2>
+          <p class="lead" style="max-width:none">I applied the 7-step NIST Risk Management Framework to assess risk for an enterprise system.</p>
+          <ul>
+            <li>Evaluated system authorization boundaries.</li>
+            <li>Drafted core System Security Plan sections: asset categorization, control selection and risk mitigation.</li>
+          </ul>
+          <div class="learned">What I learned: drawing the system boundary first makes every later step easier.</div>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="label" style="color:#aaa">Have a project in mind?</span><br>
+      <a class="talk" href="contact.html">Let's talk<span>.</span></a>
+      <div class="row label">
+        <span>&copy; <span data-year></span> Shewalem Hailemicheal</span>
+        <nav aria-label="Footer"><a href="about.html">About</a><a href="projects.html">Projects</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
