@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shewalem Hailemicheal | Cybersecurity</title>
+  <meta name="description" content="Shewalem Hailemicheal: cybersecurity professional focused on security operations, network analysis and NIST RMF. Projects, labs and notes on what I'm learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="wrap">
+    <header class="topbar label">
+      <a class="brand" href="index.html">Shewalem Hailemicheal</a>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <div class="masthead">
+      <h1>Shewalem<span>.</span></h1>
+    </div>
+    <div class="dateline label">
+      <span>Cybersecurity · Security Operations · Risk</span>
+      <span>Open to SOC &amp; ISSO roles</span>
+    </div>
+
+    <main id="main">
+      <!-- Cover story -->
+      <section class="cover">
+        <figure>
+          <img src="images/portrait-bw.jpg" alt="Portrait of Shewalem Hailemicheal" width="640" height="800">
+          <figcaption>Shewalem Hailemicheal, cybersecurity specialist.</figcaption>
+        </figure>
+        <div>
+          <span class="kicker label">Cover story</span>
+          <h2>Reading the logs <em>nobody</em> reads.</h2>
+          <p class="deck dropcap">I dig through packets, logs and policies to find what doesn't belong, then explain it clearly so people can act. This is where I show what I've built and share what I'm learning.</p>
+
+          <div class="inside">
+            <span class="label">In this issue</span>
+            <ol>
+              <li><b>01</b><a href="projects.html#linux-logs">Catching SSH brute-force attacks</a><span>Linux</span></li>
+              <li><b>02</b><a href="projects.html#packet-analysis">What a packet capture gives away</a><span>Network</span></li>
+              <li><b>03</b><a href="projects.html#sql-audit">Who can see the database?</a><span>SQL</span></li>
+              <li><b>04</b><a href="projects.html#nist-rmf">The NIST RMF, step by step</a><span>GRC</span></li>
+            </ol>
+          </div>
+          <div class="actions">
+            <a class="btn solid" href="projects.html">See the work</a>
+            <a class="btn" href="contact.html">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- The work -->
+      <section class="sec">
+        <div class="sec-head">
+          <h2>The Work<span class="dot">.</span></h2>
+          <a class="label" href="projects.html">All projects &rarr;</a>
+        </div>
+        <div class="work">
+          <article>
+            <div class="num">01</div>
+            <h3><a href="projects.html#linux-logs">Linux Log Investigation</a></h3>
+            <p>Parsed auth.log to isolate SSH brute-force attempts, trace source IPs and write clear next steps.</p>
+            <div class="tools">Bash · grep · sed · awk</div>
+          </article>
+          <article>
+            <div class="num">02</div>
+            <h3><a href="projects.html#packet-analysis">Packet Analysis &amp; Triage</a></h3>
+            <p>Found leaked credentials, port scans and suspicious payloads in simulated intrusion captures.</p>
+            <div class="tools">Wireshark · tcpdump</div>
+          </article>
+          <article>
+            <div class="num">03</div>
+            <h3><a href="projects.html#sql-audit">SQL Security Audit</a></h3>
+            <p>Audited access tables for privilege escalation and enforced least privilege with SQL filters.</p>
+            <div class="tools">SQL · MariaDB · MySQL</div>
+          </article>
+          <article>
+            <div class="num">04</div>
+            <h3><a href="projects.html#nist-rmf">NIST RMF &amp; SSP</a></h3>
+            <p>Applied the 7-step RMF and drafted System Security Plan sections: categorization, controls, mitigation.</p>
+            <div class="tools">SP 800-37 · SP 800-53</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Pull quote: change the words to your own! -->
+      <section class="quote">
+        <blockquote>Logs aren't noise. They're just unsorted.</blockquote>
+        <cite class="label">— From my lab notes</cite>
+      </section>
+
+      <!-- Credentials -->
+      <section class="sec">
+        <div class="sec-head"><h2>Credentials<span class="dot">.</span></h2></div>
+        <div class="cols3">
+          <div><span class="label red">CompTIA · Aug 2022</span><strong>Security+ ce</strong><span>Core security skills, certified.</span></div>
+          <div><span class="label red">Google · Coursera</span><strong>Cybersecurity Professional Certificate</strong><span>SIEM, Linux, SQL, Python and incident response.</span></div>
+          <div><span class="label red">Canva · Dec 2025</span><strong>Canva Essentials</strong><span>Because clear visuals make clear reports.</span></div>
+        </div>
+      </section>
+
+      <!-- The notebook (blog). Your newest posts appear here by themselves. -->
+      <section class="sec last">
+        <div class="notebook">
+          <div>
+            <span class="label red">The notebook</span>
+            <h2 class="h2" style="margin:.6rem 0 1rem">Learning in public<span class="dot">.</span></h2>
+            <p>Short notes on what I'm practicing, what tripped me up and what finally clicked. Written for anyone starting out in security.</p>
+          </div>
+          <div id="latest-posts">
+            <div class="soon">
+              <span class="label">Coming soon</span>
+              <span class="big">The first entry is being written.</span>
+              <a class="btn" href="blog.html">Visit the blog</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="label" style="color:#aaa">Hiring for SOC, cybersecurity or ISSO roles?</span><br>
+      <a class="talk" href="contact.html">Let's talk<span>.</span></a>
+      <div class="row label">
+        <span>&copy; <span data-year></span> Shewalem Hailemicheal</span>
+        <nav aria-label="Footer"><a href="about.html">About</a><a href="projects.html">Projects</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></nav>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
