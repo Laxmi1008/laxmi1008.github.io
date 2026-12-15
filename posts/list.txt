@@ -1,0 +1,7 @@
+# MY BLOG POSTS
+# Put one post file name on each line, NEWEST AT THE TOP.
+# Example:
+#   my-second-post.md
+#   my-first-post.md
+# Lines that start with # are notes and are ignored.
+
